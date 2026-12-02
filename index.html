@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimsum Juara Nusantara - Katalog Produk UMKM</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <h1 id="store-title">Dimsum Juara Nusantara Medan</h1>
+        <p class="tagline">
+          UMKM kuliner rumahan spesialis dimsum ayam & udang premium, dikukus
+          hangat setiap hari tanpa bahan pengawet.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Profil Singkat Usaha -->
+      <section class="about-card">
+        <h2>Tentang Usaha Kami</h2>
+        <p>
+          Berdiri sejak 2026,
+          <strong>Dimsum Juara Nusantara</strong> menghadirkan sajian dimsum
+          halal berkualitas restoran dengan harga ramah di kantong. Cocok untuk
+          camilan keluarga, acara kampus, maupun stok <em>frozen food</em> di
+          rumah.
+        </p>
+      </section>
+
+      <!-- Filter Kategori (Fitur Interaktif JavaScript) -->
+      <section class="catalog-section">
+        <div class="catalog-header">
+          <h2>Menu Katalog Produk</h2>
+          <div
+            class="filter-buttons"
+            role="group"
+            aria-label="Filter Kategori Produk"
+          >
+            <button class="filter-btn active" data-category="semua">
+              Semua Menu
+            </button>
+            <button class="filter-btn" data-category="kukus">
+              Dimsum Kukus
+            </button>
+            <button class="filter-btn" data-category="goreng">
+              Dimsum Goreng
+            </button>
+            <button class="filter-btn" data-category="frozen">
+              Paket Frozen
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid Produk (Minimal 4 Produk) -->
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <!-- Modal Detail Produk saat diklik -->
+    <div id="product-modal" class="modal hidden">
+      <div class="modal-content">
+        <button id="close-modal" class="close-btn" aria-label="Tutup">
+          &times;
+        </button>
+        <img id="modal-img" src="" alt="Foto Produk" />
+        <span id="modal-category" class="badge"></span>
+        <h3 id="modal-title"></h3>
+        <p id="modal-price" class="price"></p>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        &copy; 2026 Dimsum Juara Nusantara &bull; Pesan via WhatsApp:
+        0853-7288-3892
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
